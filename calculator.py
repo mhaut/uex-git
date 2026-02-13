@@ -7,7 +7,7 @@ def read_numbers():
 # Simple menu.
 print('Welcome to the calculator!')
 print('Please choose an operation:')
-print('    1. Addition')
+print('    1. AdditionXXXXX')
 print('    2. Subtraction')
 print('    3. Multiplication')
 print('    4. Division')
