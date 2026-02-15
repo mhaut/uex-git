@@ -1,3 +1,4 @@
+# Modificacion de Guillermo Caso
 # Custom function to read the two numbers.
 def read_numbers():
     num1 = float(input('Enter first number: '))
@@ -7,11 +8,11 @@ def read_numbers():
 # Simple menu.
 print('Welcome to the calculator!')
 print('Please choose an operation:')
-print('    1. Addition')
-print('    2. Subtraction')
-print('    3. Multiplication')
-print('    4. Division')
-print('    5. Exit')
+print(' H  1. Addition')
+print(' e  2. Subtraction')
+print(' l  3. Multiplication')
+print(' l  4. Division')
+print(' o  5. Exit')
 
 # Main loop.
 while True:
