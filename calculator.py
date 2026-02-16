@@ -1,38 +1,38 @@
 # Custom function to read the two numbers.
 def read_numbers():
-    num1 = float(input('Enter first number: '))
-    num2 = float(input('Enter second number: '))
+    num1 = float(input('Inserte primer operando: '))
+    num2 = float(input('Inserte segundo operando: '))
     return num1, num2
 
 # Simple menu.
-print('Welcome to the calculator!')
-print('Please choose an operation:')
-print('    1. Addition')
-print('    2. Subtraction')
-print('    3. Multiplication')
-print('    4. Division')
-print('    5. Exit')
+print('¡Bienvenido a la calculadora!')
+print('Elija una operación:')
+print('    1. Suma')
+print('    2. Resta')
+print('    3. Multiplicación')
+print('    4. División')
+print('    5. Salir')
 
 # Main loop.
 while True:
 
-    choice = input('\nEnter your choice (1-5): ')
+    choice = input('\nIntroduzca su elección (1-5): ')
 
     if choice in ('1', '2', '3', '4', '5'):
         if choice == '1':
             num1, num2 = read_numbers()
             result = num1 + num2
-            print(f'Result: {result}')
+            print(f'Resultado: {result}')
         
         elif choice == '2':
             num1, num2 = read_numbers()
             result = num1 - num2
-            print(f'Result: {result}')
+            print(f'Resultado: {result}')
         
         elif choice == '3':
             num1, num2 = read_numbers()
             result = num1 * num2
-            print(f'Result: {result}')
+            print(f'Resultado: {result}')
         
         elif choice == '4':
             try:
@@ -40,9 +40,9 @@ while True:
                 result = num1 / num2
                 print(f'Result: {result}')
             except ZeroDivisionError:
-                print("Error: division by zero")
+                print("Error: división por cero")
         
         elif choice == '5':
             break
     else:
-        print('Invalid Input')
+        print('Entrada no válida')
