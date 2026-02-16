@@ -120,3 +120,6 @@ This project is licensed under the GNU General Public License v3.0 - see the [LI
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 [linkedin-shield]: https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
 [linkedin-url]: https://linkedin.com/in/sfandres
+
+# Modificación añadida
+Línea agregada por Roberto García para el ejercicio 11 de la Tarea 2 de Sistemas Multimeda
